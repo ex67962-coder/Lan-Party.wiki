@@ -4,3 +4,10 @@
 3. RF003 - Gestão de Pagamentos - Permitir o pagamento da inscrição no evento para utilizadores externos á Universidade.
 4. RF004 - Gestão de Torneios - Permitir a inscrição dos utilizadores em diversos torneios.
 5. RF005 - Gestão de Lugares - Atribuição manual de lugares ou cadeiras na área da Lan Party
+
+* Requisitos não funcionais
+RNF001 Performance - O Sistema deve ser capaz de suportar um elevado número de acessos e transações.
+RNF002 Escalabilidade - A arquitetura deve permitir o aumento da capacidade de processamento/armazenamento.
+RNF003 Usabilidade - A interface de inscrição e consulta de resultados deve ser intuitiva e fácil de usar.
+RNF004 Segurança - Proteger dados pessoais dos utilizadores e informações de pagamento
+RNF005 Disponibilidade - O sistema deve estar operacional continuamente, especialmente nos dias de evento.
